@@ -20,14 +20,14 @@ The Focus-Slack.ahk script does the same thing for Slack, and Focus-GoogleChat.a
 Obviously you can do this for pretty much any Windows application; the script is pretty straight-forward.
 
 Here is how I use them-
-  (1) VM for CEO
-  (5) VM for Dev
-(I kindof think of this as left/right brain activity.)
+*   (1) VM for CEO
+*   (5) VM for Dev
+_(I kindof think of this as left/right brain activity.)_
 
-  (3) Google Chat - it's the center; the most used key
-  (4) Slack - which I think of secondary to GChat (3)
+*   (3) Google Chat - it's the center; the most used key
+*   (4) Slack - which I think of secondary to GChat (3)
 
-  (2) Meetings - (video chat)
+*   (2) Meetings - (video chat)
 
 This setup allows me to be in flow on one of my VM's; when I hear a Ding notification, quickly click (3) to read/write, then switch back to (1) and continue somewhat more seamlessly.  Whereas before, this took a lot more clicks and then getting lost in the windows shuffle.
 
