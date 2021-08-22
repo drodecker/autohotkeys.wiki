@@ -22,6 +22,7 @@ Obviously you can do this for pretty much any Windows application; the script is
 Here is how I use them-
 *   (1) VM for CEO
 *   (5) VM for Dev
+
 _(I kindof think of this as left/right brain activity.)_
 
 *   (3) Google Chat - it's the center; the most used key
