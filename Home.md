@@ -9,7 +9,7 @@ In college I had a somewhat anti-computer Med School teacher; they pointed out t
 This project isn't about traditional hotkeys, like Ctrl-A, Ctrl-X, alt-tab, Ctrl-V; for things like that you can already DIY.  BTW- here's a quick [cheat sheet for common keyboard combinations](http://url.localsplash.com/hotkeys).
 
 Enter Autohotkeys! 
-This project has scripts for Autohotkey (AHK), a windows application that allows programming of basic desktop tasks, like clicking on windows and entering text.  The implementation of those script, I recommended using with Microsoft Natural Keyboard which come with special silver buttons ("Favorites" keys) to launch the AHK script. (shown as item #2 in the below image)![Favorites keys shown as #2](https://i.stack.imgur.com/hclYu.jpg)
+This project has scripts for Autohotkey (AHK), a windows application that allows programming of basic desktop tasks, like clicking on windows and entering text.  The implementation of those script, I recommended using with Microsoft Natural Keyboard which come with special silver buttons ("Favorites" keys) to launch the AHK script. (shown as item #2 in the keyboard image)![Favorites keys shown as #2](https://i.stack.imgur.com/hclYu.jpg)
 
 You get five special keys with the MSFT keyboard.  By using the AHK script, those buttons will now activate the windows application I've set it to.
 
